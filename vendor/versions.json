@@ -4,8 +4,8 @@
       "name": "ather",
       "title": "Ather",
       "package": "com.athermobileapp",
-      "version": "13.6.0",
-      "version_code": "327",
+      "version": "13.7.1",
+      "version_code": "334",
       "splits": "config.arm64_v8a config.en config.mdpi"
     },
     {
