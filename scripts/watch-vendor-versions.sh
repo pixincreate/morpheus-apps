@@ -211,9 +211,9 @@ if [ -n "$DRY_RUN" ]; then
   exit 0
 fi
 
-git -C "$ROOT" push origin "HEAD:${GITHUB_REF_NAME:-main}"
+git -C "$ROOT" push origin "HEAD:${GITHUB_REF_NAME:-master}"
 
-gh workflow run build.yml -R "$BUILD_REPO" --ref "${GITHUB_REF_NAME:-main}"
+gh workflow run build.yml -R "$BUILD_REPO" --ref "${GITHUB_REF_NAME:-master}"
 sleep 10
 run_url="$(gh run list -R "$BUILD_REPO" --workflow build.yml --limit 1 \
   --json url --jq '.[0].url' 2>/dev/null || true)"
