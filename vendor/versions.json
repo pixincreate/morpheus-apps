@@ -4,16 +4,16 @@
       "name": "ather",
       "title": "Ather",
       "package": "com.athermobileapp",
-      "version": "13.7.1",
-      "version_code": "334",
+      "version": "14.0.0",
+      "version_code": "335",
       "splits": "config.arm64_v8a config.en config.mdpi"
     },
     {
       "name": "nothingx",
       "title": "Nothing X",
       "package": "com.nothing.smartcenter",
-      "version": "3.10.6",
-      "version_code": "3100600",
+      "version": "3.10.7",
+      "version_code": "3100700",
       "splits": ""
     }
   ]
